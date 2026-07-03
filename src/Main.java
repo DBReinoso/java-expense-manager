@@ -1,19 +1,12 @@
 import java.util.Scanner;
-/** PAC DESARROLLO M03B 1S2324
- *  Sigue las especificaciones del enunciado de la pac de Desarrollo
- *  No se puede importar ninguna otra clase, dentro de esta clase.
- *  Obligatorio utilizar esta plantilla
- *  
- *  
- *  
- */
+
 public class Main {
 
     
 
 
 	public static void main(String[] args) {
-    	//inserta código aquí
+    	
     	Scanner sc = new Scanner(System.in); 
     	
     	Usuario usuario= LeerUsuario();	    	
@@ -110,9 +103,9 @@ public class Main {
 
 
 
-/**** Mostrar las distintas opciones validas del Menu de Opciones ****/
+
     public static void mostrarMenu(){
-    	//inserta código aquí
+    	
     	System.out.println("Realiza una nueva acción");
     	System.out.println("1 Introduce un nuevo gasto");
     	System.out.println("2 Introduce un nuevo ingreso");
@@ -123,13 +116,13 @@ public class Main {
     }
 
     
-/**** Función que lee por teclado los datos del usuario y los devuelve como un objeto de tipo Usuario. ****/
+
     private static Usuario LeerUsuario(){
     	
     	Usuario usuario = new Usuario();
       	
     	
-    	//inserta código aquí
+    	
    
         return usuario;
     }
